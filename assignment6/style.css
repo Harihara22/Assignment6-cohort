@@ -1,0 +1,329 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body, html {
+    height: 100%;
+    width: 100%;
+}
+
+
+.offers p{
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    text-align: center;
+
+}
+
+.offers {
+    background-color: #2a2857;
+    padding: 5px;
+    width: 100%;
+    font-weight: 600;
+    color: white;
+}
+
+/* for header */
+.header{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 1rem;
+    margin: 2rem;
+    border-radius: 18px;
+    align-items: center;
+    background-color: white;
+
+
+    z-index: 100;
+
+    position: absolute;
+    width: 96%;
+    top: 0;
+}
+
+.header .underPages a{
+    padding-left: 2rem;
+    color: black;
+    text-decoration: none;
+    font-family: "Reckless";
+    font-size: 1.3rem;
+}
+
+.logo{
+    padding-left: 1rem;
+}
+
+.pages{
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+.header .pages a{
+    font-family: "Roboto Mono";
+    padding-left: 0.5rem;
+    color: black;
+    font-weight: 500;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+.img_container{
+    background-image: url(./assets/AlpineBerry_mobile.webp);
+     background-size: cover;
+    background-position: 30% 22%;
+    padding: 2rem;
+    padding-top: 23rem;
+    height: 48vw;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.img_container h4{
+    font-size: 5rem;
+    font-weight: 300;
+    color: white;
+}
+
+.img_container p{
+    color: white;
+}
+
+.img_container .shop_Now_Btn{
+    width: fit-content;
+    padding: 15px 50px;
+    border: none;
+    border-radius: 25px;
+    background-color: #2a2857;
+    color: white;
+    font-weight: 500;
+    font-size: 1rem;
+
+    transition: all 0.3s ease;
+}
+
+.img_container .shop_Now_Btn:hover{
+    background-color: white;
+    color: black;
+}
+
+/* best seller section */
+.exploreSection{
+    background-color: #fbf9eb;
+}
+
+.exploreSection h2{
+    text-align: center;
+    font-size: 3rem;
+    font-weight: 100;
+    font-family: monospace;
+    padding: 150px;
+    letter-spacing: 1px;
+}
+
+#bsTag{
+    display: flex;
+    justify-content: center;
+}
+
+#bsTag h3{
+    text-transform: uppercase;
+    width: fit-content;
+    background-color: #daaeea;
+    padding: 0.2rem;
+    font-size: 2rem;
+    transform: rotateY(15deg);
+    font-weight: 800;
+}
+
+
+/* responsive */
+
+/* Tablet */
+@media (max-width: 1024px){
+
+    .header{
+        width: 94%;
+        margin: 1rem;
+        padding: 1rem;
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    .header .underPages a{
+        padding-left: 1rem;
+        font-size: 1rem;
+    }
+
+    .pages{
+        gap: 1rem;
+    }
+
+    .header .pages a{
+        font-size: 0.9rem;
+    }
+
+    .img_container{
+        height: 75vh;
+        padding-top: 18rem;
+        background-position: center;
+    }
+
+    .img_container h4{
+        font-size: 3.5rem;
+    }
+
+    .exploreSection h2{
+        font-size: 2.2rem;
+        padding: 100px 40px;
+    }
+
+    #bsTag h3{
+        font-size: 1.5rem;
+    }
+}
+
+
+/* Mobile */
+@media (max-width: 768px){
+
+    .offers p{
+        font-size: 0.7rem;
+    }
+
+    .header{
+        position: static;
+        width: 100%;
+        margin: 0;
+        border-radius: 0;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem;
+        gap: 1rem;
+    }
+
+    .logo{
+        padding-left: 0;
+    }
+
+    .underPages{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.8rem;
+    }
+
+    .header .underPages a{
+        padding-left: 0;
+        font-size: 0.95rem;
+    }
+
+    .pages{
+        flex-wrap: wrap;
+        gap: 0.8rem;
+    }
+
+    .header .pages a{
+        font-size: 0.85rem;
+    }
+
+    .img_container{
+        height: 90vh;
+        padding: 2rem;
+        padding-top: 10rem;
+        background-position: center;
+        justify-content: center;
+    }
+
+    .img_container h4{
+        font-size: 2.5rem;
+        line-height: 1.1;
+    }
+
+    .img_container p{
+        font-size: 0.9rem;
+    }
+
+    .img_container .shop_Now_Btn{
+        padding: 12px 35px;
+        font-size: 0.9rem;
+    }
+
+    .exploreSection h2{
+        font-size: 1.8rem;
+        padding: 80px 20px;
+    }
+
+    #bsTag h3{
+        font-size: 1.1rem;
+        text-align: center;
+    }
+}
+
+
+/* Small Mobile */
+@media (max-width: 480px){
+
+    .img_container h4{
+        font-size: 2rem;
+    }
+
+    .img_container{
+        padding-top: 8rem;
+    }
+
+    .exploreSection h2{
+        font-size: 1.4rem;
+        padding: 60px 15px;
+    }
+
+    #bsTag h3{
+        font-size: 0.9rem;
+    }
+}
+
+
+/* for hamburger */
+/* HAMBURGER */
+
+.menu_icon{
+    display: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+
+/* MOBILE */
+
+@media (max-width:795px){
+
+
+    .menu_icon{
+    display: block;
+    color: black;
+    font-size: 2rem;
+}
+
+    .underPages,
+    .pages{
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+        padding-top: 1rem;
+    }
+
+    .header:hover .underPages,
+.header:hover .pages{
+    display: flex;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+}
